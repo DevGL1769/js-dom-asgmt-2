@@ -2,7 +2,7 @@ const imgContainer = document.querySelector(".image-container");
 const buttons = document.querySelectorAll('.btn');
 
 const defaultImage = document.createElement("img");
-defaultImage.src = "season trees collage.jpg";
+defaultImage.src = "q1 assets\season trees collage.jpg";
 defaultImage.alt = "Default season image";
 imgContainer.append(defaultImage);
 
@@ -13,16 +13,16 @@ buttons.forEach((button) => {
         const season = button.textContent.trim();
         if(seasonImage.includes(season)) {
             if(season === 'Spring'){
-                defaultImage.src = "spring_trees.jpg";
+                defaultImage.src = "q1 assets\spring_trees.jpg";
                 defaultImage.alt = "Spring Trees";
             } else if(season === "Summer"){
-                defaultImage.src = "summer-trees.jpg";
+                defaultImage.src = "q1 assets\summer-trees.jpg";
                 defaultImage.alt = "Summer Trees";
             } else if(season === "Autumn"){
-                defaultImage.src = "autumn trees.jpg";
+                defaultImage.src = "q1 assets\autumn trees.jpg";
                 defaultImage.alt = "Autumn Trees";
             } else {
-                defaultImage.src = "winter trees.jpg";
+                defaultImage.src = "q1 assets\winter trees.jpg";
                 defaultImage.alt = "Winter Trees";
             }
         }
