@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,15 @@
     <link rel="stylesheet" href="q4.css">
     <title>Document</title>
 </head>
+
 <body>
+
     <h1>Sizing an Image</h1>
     <p>Increase the width of an image by clicking the plus button and decrease by clicking the minus button. For every action, the image increases or decreases by 5px.</p>
-    <img src="q2 assets\happy-dog.webp" alt="dog">
-    <p>Width: 300px</p>
+    <p id="img-small-warning">Can't Visible. Increase the size of the Image.</p>
+    <p id="img-large-warning">Too big. Decrease the size of the Image.</p>
+    <img src="q2 assets/happy-dog.webp" alt="dog" id="image-container">
+    <p id="img-size-msg">Width: 300px</p>
 
     <div class="btn-group" role="group" aria-label="Basic example">
         <button type="button" class="btn btn-secondary">-</button>
@@ -19,5 +24,8 @@
         <button type="button" class="btn btn-secondary">+</button>
     </div>
 
+    <script src="q4.js"></script>
+
 </body>
+
 </html>
